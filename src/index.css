@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.hero-bg-shape {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 80%; /* only right side */
+  height: 100vh;
+  background: linear-gradient(110deg, #5A7CFF 0%, #2C38FF 60%, #ffffff 100%);
+  clip-path: polygon(100% 0, 100% 60%, 100% 79%, 89% 100%, 58% 100%, 7% 27%, 4% 14%, 8% 4%, 15% 0);
+  z-index: 0;
+}
